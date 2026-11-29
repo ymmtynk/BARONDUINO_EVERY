@@ -14,7 +14,7 @@ Embedded in your own device or in a commercial product — feel free.
 |---|---|
 | ソフトウェア(BODYのファームウェア、Arduino IDE用のボード定義・ツール)<br>Software (BODY firmware, Arduino IDE board definitions and tools) | [MIT License](LICENSE) |
 | ドキュメント・画像(README、図、写真)<br>Documentation and images (READMEs, drawings, photos) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| BODY ハードウェアの設計・製造データ / BODY hardware design and manufacturing data | [CERN-OHL-P-2.0](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY/blob/main/LICENSE-HARDWARE) — Rev.A4公開準備中 / Rev.A4 release in preparation |
+| BODY ハードウェアの設計・製造データ / BODY hardware design and manufacturing data | [CERN-OHL-P-2.0](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY/blob/main/LICENSE-HARDWARE) — Rev.A4公開済み / Rev.A4 published |
 | HEAD ハードウェアの製造データ / HEAD hardware manufacturing data | 非公開 / Not published |
 
 CC BY 4.0 の表示例 / Attribution example:
@@ -23,9 +23,9 @@ CC BY 4.0 の表示例 / Attribution example:
 ## Third-party components / 第三者のもの
 
 - BODYのファームウェアは [ch55xduino](https://github.com/DeqingSun/ch55xduino)(LGPL-2.1)を使ってビルドしています。
-  ファームウェアのソースは開発・検証後に[BODY専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)でMITライセンスにより公開予定です。
+  ファームウェアRev.5のソースは[BODY専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)でMITライセンスにより公開済みです。
   The BODY firmware is built with [ch55xduino](https://github.com/DeqingSun/ch55xduino) (LGPL-2.1).
-  Its original source is planned for release under MIT in the [BODY repository](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY) after development and verification.
+  Its original Rev.5 source is published under MIT in the [BODY repository](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY).
 - Arduino is a trademark of Arduino S.r.l.
   BARONDUINO EVERY is an independent derivative of the Arduino Nano Every and is not affiliated with or endorsed by Arduino.
 
