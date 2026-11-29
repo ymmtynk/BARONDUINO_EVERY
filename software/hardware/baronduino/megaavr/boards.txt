@@ -1,0 +1,46 @@
+# BARONDUINO boards
+# Based on Arduino megaAVR Boards 1.8.8 (nona4809).
+# Core and variant are referenced from arduino:megaavr, so the HEAD runs
+# exactly the same code as an Arduino Nano Every.
+# See: https://arduino.github.io/arduino-cli/latest/platform-specification/
+
+menu.mode=Registers emulation
+
+##############################################################
+
+every.name=BARONDUINO EVERY
+
+# Upload through BODY (CH552G): SerialUPDI over the BODY's USB CDC port.
+# BODY switches to the UPDI side when the port is opened with 8E2.
+# No 1200bps touch: on BODY, 1200bps is the trigger for its own bootloader.
+every.upload.tool=avrdude
+every.upload.tool.default=avrdude
+every.upload.protocol=serialupdi
+every.upload.maximum_size=49152
+every.upload.maximum_data_size=6144
+every.upload.speed=115200
+every.upload.extra_params=-P{serial.port}
+every.upload.extra_files=
+
+every.build.mcu=atmega4809
+every.build.f_cpu=16000000L
+# Same board macro as Nano Every, so libraries that check
+# ARDUINO_AVR_NANO_EVERY treat the HEAD as a Nano Every.
+every.build.board=AVR_NANO_EVERY
+every.build.core=arduino:arduino
+every.build.variant=arduino:nona4809
+every.build.text_section_start=.text=0x0
+every.build.extra_flags={build.328emulation} -DMILLIS_USE_TIMERB3 -DNO_EXTERNAL_I2C_PULLUP
+
+# Fuses written on every upload (same values as Nano Every):
+# OSCCFG=0x01 (16MHz), SYSCFG0=0xC9, BOOTEND=0x00 (no bootloader)
+every.bootloader.SYSCFG0=0xC9
+every.bootloader.BOOTEND=0x00
+every.bootloader.OSCCFG=0x01
+
+every.menu.mode.on=ATMEGA328
+every.menu.mode.on.build.328emulation=-DAVR_NANO_4809_328MODE
+every.menu.mode.off=None (ATMEGA4809)
+every.menu.mode.off.build.328emulation=
+
+##############################################################
