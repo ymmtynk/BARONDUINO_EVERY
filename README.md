@@ -114,7 +114,7 @@ BARONDUINO EVERYの考え方を、手に取れる形で紹介するための**PC
 
 ## 開発状況
 
-本リポジトリは資料整備中です。掲載している基板仕様は設計資料に基づき、実機評価前の項目を含みます。試作BODYとHEAD A8でArduino IDEからの書き込みとシリアルモニタへの自動復帰を確認済みです。[ボード定義と設定方法](software/README.md)を公開しています。BODY Rev.A4の設計データ（CERN-OHL-P-2.0）およびファームウェアRev.5（MIT）は[専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)で公開済みです。Rev.4ファームウェアは試作実機で確認済みで、Rev.5はコメントのみ変更しています。Rev.A4基板の実機評価は未実施です。HEADの製造データは非公開です。
+本リポジトリは資料整備中です。掲載している基板仕様は設計資料に基づき、実機評価前の項目を含みます。試作BODYとHEAD A8でArduino IDEからの書き込みとシリアルモニタへの自動復帰を確認済みです。[ボード定義と設定方法](software/README.md)を公開しています。BODY Rev.A4の設計データ（CERN-OHL-P-2.0）およびファームウェアRev.5（MIT）は[専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)で公開済みです。Rev.4ファームウェアは試作実機で確認済みで、Rev.5はコメントのみ変更しています。Rev.A4の回路構成および主要機能は電気的に等価な試作回路を用いて実機検証済みです。Rev.A4のPCBレイアウトでの実機評価は今後実施予定です。HEADの製造データは非公開です。
 
 ## ライセンス
 
