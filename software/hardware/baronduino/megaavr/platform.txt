@@ -1,0 +1,16 @@
+# BARONDUINO platform
+# Everything not written here (compiler, recipes, discovery, monitor)
+# is inherited from the referenced core platform arduino:megaavr.
+
+name=BARONDUINO Boards
+version=0.1.0
+
+# Arduino megaAVR 1.8.8 uses avrdude 6.3.0-arduino17, which has no serialupdi.
+# Use avrdude 8.0.0-arduino1 (installed under packages/arduino/tools/avrdude).
+tools.avrdude.path={runtime.tools.avrdude-8.0.0-arduino1.path}
+tools.avrdude.cmd.path={path}/bin/avrdude
+tools.avrdude.config.path={path}/etc/avrdude.conf
+
+# Always verify after upload, regardless of the IDE's "Verify code after upload".
+# Pogo-pin contact can fail silently, so a read-back check is worth ~0.4s.
+tools.avrdude.upload.params.noverify=
