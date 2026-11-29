@@ -59,13 +59,13 @@ flowchart TB
 
 *概念図です。表面デバッグ端子の実際の位置・形状・ピン配置は基板レイアウト図で確認してください。*
 
-## BODY — Rev.A3
+## BODY — Rev.A4
 
-<img src="../assets/body-reva3-top.png" alt="BODY Rev.A3の実基板PNG" width="470">
+<img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO_EVERY_BODY/main/hardware/images/BARONDUINO_EVERY_BODY_RevA4_top.png" alt="BODY Rev.A4の基板PNG" width="470">
 
-*Rev.A3の未実装基板レンダリングです（参考画像）。公開対象のハードウェアはRev.A4です。*
+*Rev.A4の未実装基板レンダリングです。上部の実寸比較図はRev.A3の参考画像です。*
 
-BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)に公開予定です。HEADの製造データは非公開です。
+BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)に公開済みです。Rev.A4基板の実機評価は未実施です。HEADの製造データは非公開です。
 
 - CH552GによるUSB通信・SerialUPDIインターフェース
 - USB Type-C
