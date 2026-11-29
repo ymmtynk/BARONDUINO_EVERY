@@ -65,7 +65,7 @@ flowchart TB
 
 *Rev.A4の未実装基板レンダリングです。上部の実寸比較図はRev.A3の参考画像です。*
 
-BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)に公開済みです。Rev.A4基板の実機評価は未実施です。HEADの製造データは非公開です。
+BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)に公開済みです。Rev.A4の回路構成および主要機能は電気的に等価な試作回路を用いて実機検証済みです。Rev.A4のPCBレイアウトでの実機評価は今後実施予定です。HEADの製造データは非公開です。
 
 - CH552GによるUSB通信・SerialUPDIインターフェース
 - USB Type-C
