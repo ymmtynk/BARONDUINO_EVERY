@@ -31,9 +31,17 @@ HEADの埋め込み前後で、使用するBODYは同じです。接続する端
 
 ※具体的な書き込み・シリアル通信機能、接続手順および専用ソフトウェアの提供内容は、実機検証後に詳細を掲載します。
 
-## 公開準備中
+## Arduino IDE ボード定義（手動導入版 v0.1.0）
 
-- Arduino IDEのボード設定と互換性確認結果
-- ブートローダー・ヒューズ設定
-- BODY専用ソフトウェアと書き込み・シリアル通信手順
-- シリアル通信と動作確認例
+2026-11-30、試作BODYとHEAD A8でIDEからの書き込みとシリアルモニタへの自動復帰を確認しました。
+
+1. Arduino IDEに Arduino megaAVR Boards 1.8.8 をインストールします。
+2. Arduinoのツール avrdude 8.0.0-arduino1 がインストールされていることを確認します。
+3. [boards.txt](hardware/baronduino/megaavr/boards.txt) と [platform.txt](hardware/baronduino/megaavr/platform.txt) をスケッチブックの `hardware/baronduino/megaavr/` に配置し、IDEを再起動します。
+4. BARONDUINO Boards → BARONDUINO EVERY を選択し、BODYのシリアルポートを選んで書き込みます。
+
+SerialUPDI 115200 bps、16 MHz、書き込み後の読み戻し照合を使用します。専用PID取得までは手動でボードを選択してください。ボードマネージャ配布は準備中です。
+
+**注意:** シリアルポートを1200 bpsで開いて閉じると、BODY自身がファーム更新用ブートローダーに入ります。HEADへの書き込みには1200 bpsタッチを使用しません。
+
+BODYのファームウェアおよびRev.A4のハードウェアは[専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)で公開準備中です。
