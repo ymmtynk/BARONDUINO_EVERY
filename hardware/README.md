@@ -63,7 +63,9 @@ flowchart TB
 
 <img src="../assets/body-reva3-top.png" alt="BODY Rev.A3の実基板PNG" width="470">
 
-*Rev.A3の未実装基板レンダリングです。*
+*Rev.A3の未実装基板レンダリングです（参考画像）。公開対象のハードウェアはRev.A4です。*
+
+BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)に公開予定です。HEADの製造データは非公開です。
 
 - CH552GによるUSB通信・SerialUPDIインターフェース
 - USB Type-C
