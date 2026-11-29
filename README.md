@@ -114,6 +114,10 @@ BARONDUINO EVERYの考え方を、手に取れる形で紹介するための**PC
 
 本リポジトリは資料整備中です。掲載している基板仕様は設計資料に基づき、実機評価前の項目を含みます。Arduino IDEの設定、BODYのファームウェア、書き込み手順、埋め込み後の表面端子の使用方法は、検証に合わせて公開します。
 
+## ライセンス
+
+ライセンスの考え方と対象ごとの内容は [LICENSING.md](LICENSING.md) を参照してください。
+
 ## Trademarks / 商標について
 
 The NFC Forum Wayfinding Marks is a registered trademark owned by the NFC Forum, Inc.
