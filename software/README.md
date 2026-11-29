@@ -44,4 +44,4 @@ SerialUPDI 115200 bps、16 MHz、書き込み後の読み戻し照合を使用�
 
 **注意:** シリアルポートを1200 bpsで開いて閉じると、BODY自身がファーム更新用ブートローダーに入ります。HEADへの書き込みには1200 bpsタッチを使用しません。
 
-BODYのファームウェアRev.5およびRev.A4のハードウェアは[専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)で公開済みです。Rev.4ファームウェアは試作実機で確認済み、Rev.5はコメントのみの変更です。Rev.A4基板は未評価です。
+BODYのファームウェアRev.5およびRev.A4のハードウェアは[専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)で公開済みです。Rev.4ファームウェアは試作実機で確認済み、Rev.5はコメントのみの変更です。Rev.A4の回路構成および主要機能は電気的に等価な試作回路を用いて実機検証済みです。Rev.A4のPCBレイアウトでの実機評価は今後実施予定です。
