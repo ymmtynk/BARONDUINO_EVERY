@@ -80,7 +80,7 @@ BARONDUINOは、Arduino Nanoでも大きすぎる用途に向けて始まった�
 
 ## Hardware at a glance
 
-| 項目 | HEAD Rev.A10 | BODY Rev.A3 |
+| 項目 | HEAD Rev.A10 | BODY Rev.A4 |
 | --- | --- | --- |
 | 主なIC | ATmega4809 | CH552G |
 | 基板寸法 | **25.40 × 10.16 × 0.8 mm** | 31 × 28 × 1.6 mm |
@@ -114,7 +114,7 @@ BARONDUINO EVERYの考え方を、手に取れる形で紹介するための**PC
 
 ## 開発状況
 
-本リポジトリは資料整備中です。掲載している基板仕様は設計資料に基づき、実機評価前の項目を含みます。試作BODYとHEAD A8でArduino IDEからの書き込みとシリアルモニタへの自動復帰を確認済みです。[ボード定義と設定方法](software/README.md)を公開しています。BODY Rev.A4の設計データ（CERN-OHL-P-2.0）およびファームウェア（MIT）は専用リポジトリで公開準備中です。HEADの製造データは非公開です。
+本リポジトリは資料整備中です。掲載している基板仕様は設計資料に基づき、実機評価前の項目を含みます。試作BODYとHEAD A8でArduino IDEからの書き込みとシリアルモニタへの自動復帰を確認済みです。[ボード定義と設定方法](software/README.md)を公開しています。BODY Rev.A4の設計データ（CERN-OHL-P-2.0）およびファームウェアRev.5（MIT）は[専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)で公開済みです。Rev.4ファームウェアは試作実機で確認済みで、Rev.5はコメントのみ変更しています。Rev.A4基板の実機評価は未実施です。HEADの製造データは非公開です。
 
 ## ライセンス
 
