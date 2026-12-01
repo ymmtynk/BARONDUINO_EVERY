@@ -1,14 +1,15 @@
-# PCB Business Card — Parts List (Rev.A1)
+# PCB Business Card — Parts List (Rev.A2)
 
-出典: BARONDUINO_BUSINESS_CARD_RevA1_BOM.csv（設計資料）。**DNP = 実装しない部品**。
+出典: BARONDUINO_BUSINESS_CARD_RevA2_BOM.csv（設計資料）。**DNP = 実装しない部品**。
 
 | ブロック | 主な部品 | 数量 | 備考 |
 | --- | --- | ---: | --- |
 | HEAD | ATmega4809 VQFN-48 | 1 | 6 × 6 mm / 0.4 mmピッチ |
 | HEAD | 100 nF / 0402 | 3 | H_C1–C3 |
 | HEAD | 4.7 µF / 0603 | 1 | H_C4 |
-| HEAD | LED / 0402 | 1 | H_D1 |
-| HEAD | 1 kΩ / 0402 | 1 | H_R1 |
+| HEAD | 赤LED / 0402 | 1 | H_D1、電源表示 |
+| HEAD | 青LED / 0402 | 1 | H_D2、D13連動 |
+| HEAD | 4.7 kΩ / 0402 | 2 | H_R1、H_R2 |
 | BODY | CH552G / SOP-16 | 1 | B_U1 |
 | BODY | USB4085-GF-A | 1 | USB-C |
 | BODY | DIPポゴピン | 5 | B_P1–P5 |

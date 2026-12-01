@@ -1,4 +1,4 @@
-# NFC / LED — PCB Business Card Rev.A1
+# NFC / LED — PCB Business Card Rev.A2
 
 ## 動作の概念図
 

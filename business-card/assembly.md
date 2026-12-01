@@ -1,6 +1,6 @@
 # PCB Business Card — Assembly Guide
 
-対象: **BARONDUINO_BUSINESS_CARD Rev.A1**（HEAD Rev.A10 / BODY Rev.A3）
+対象: **BARONDUINO_BUSINESS_CARD Rev.A2**（HEAD Rev.A11 / BODY Rev.A4）
 
 > このページは設計資料に基づく暫定ガイドです。実機での組立・書き込み・NFC動作確認を完了した正式手順ではありません。
 
@@ -25,7 +25,7 @@ P&Pの回転角はIPC-7351の0°基準です。実装前に基板のシルクと
 | B_D1 PRTR5V0U2X | 幅広ランドの1番ピン（GND）が左下 | ● |
 | B_D2 B5819WS | カソード（+5V側）が右 | 「▶\|」 |
 | H_U1 ATmega4809 | 45°回転、1番ピンが上の角（P&P 315°） | ▲ |
-| H_D1 LED | カソード（GND）が下 | バー |
+| H_D1 電源LED（赤）、H_D2 D13 LED（青） | どちらもカソード（GND）が右（P&P 180°） | ダイオード記号のバー（電源はP、D13はM） |
 | N_U1 NT3H2111 | 1番ピンが左上（P&P 0°） | なし |
 | N_D1 LED | カソードが金の罫線側（左）、アノードが右でN_R1へ | なし（意図的に省略） |
 
