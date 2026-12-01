@@ -18,9 +18,9 @@
 
 ## 実際の基板とサイズ感
 
-![実際のHEAD・BODY基板PNGを使った100円玉・500円玉との同一縮尺比較](../assets/pcb-size-comparison.svg)
+![単体版のHEAD Rev.A11・BODY Rev.A4と100円玉・500円玉との同一縮尺比較](../assets/pcb-size-comparison.svg)
 
-*基板は設計データから出力したPNG、硬貨は直径に基づく模式図です。すべて同一縮尺で比較しています。*
+*単体版のHEAD Rev.A11とBODY Rev.A4のサイズ比較です。名刺Rev.A1に含まれる基板の版は下の構成欄に記載しています。*
 
 **A business card that is also a circuit board.**
 

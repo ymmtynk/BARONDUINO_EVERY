@@ -13,7 +13,7 @@ BARONDUINOは、その疑問から生まれました。
 
 ## 実寸比較 — 100円玉・500円玉と並べる
 
-![HEAD Rev.A10・BODY Rev.A3と100円玉（直径22.6mm）、500円玉（直径26.5mm）の同一縮尺比較](assets/pcb-size-comparison.svg)
+![HEAD Rev.A11・BODY Rev.A4と100円玉（直径22.6mm）、500円玉（直径26.5mm）の同一縮尺比較](assets/pcb-size-comparison.svg)
 
 *HEAD/BODYは実際の基板PNGを使用し、硬貨は寸法比較用の模式図です。すべて同じ縮尺（15 px/mm）で配置しています。*
 
@@ -80,11 +80,12 @@ BARONDUINOは、Arduino Nanoでも大きすぎる用途に向けて始まった�
 
 ## Hardware at a glance
 
-| 項目 | HEAD Rev.A10 | BODY Rev.A4 |
+| 項目 | HEAD Rev.A11 | BODY Rev.A4 |
 | --- | --- | --- |
 | 主なIC | ATmega4809 | CH552G |
 | 基板寸法 | **25.40 × 10.16 × 0.8 mm** | 31 × 28 × 1.6 mm |
 | 主な接続 | 側面24端子、裏面5接点、表面デバッグ4端子 | USB-C、ポゴピン5点、J2（1×7、通常未実装） |
+| 表示LED | 電源（赤）、D13（青） | PWR / HEAD / PROG / MON |
 | 役割 | 埋め込み・実装後の開発と更新 | SerialUPDI書き込み・USBシリアル通信 |
 
 詳細は[ハードウェア仕様](hardware/README.md)をご覧ください。
