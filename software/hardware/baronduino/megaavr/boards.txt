@@ -8,7 +8,7 @@ menu.mode=Registers emulation
 
 ##############################################################
 
-every.name=BARONDUINO EVERY
+every.name=BARONDUINO Every
 
 # Upload through BODY (CH552G): SerialUPDI over the BODY's USB CDC port.
 # BODY switches to the UPDI side when the port is opened with 8E2.
