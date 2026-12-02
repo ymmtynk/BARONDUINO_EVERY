@@ -11,11 +11,15 @@ BARONDUINOは、その疑問から生まれました。
 
 目指したのは、単に小さなArduino互換ボードではありません。**回路の中に、存在を意識させずに「埋め込める」マイコン**です。
 
-## 実寸比較 — 100円玉・500円玉と並べる
+## HEAD / BODY
 
-![HEAD Rev.A11・BODY Rev.A4と100円玉（直径22.6mm）、500円玉（直径26.5mm）の同一縮尺比較](assets/pcb-size-comparison.svg)
+<img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_head_t_s.png" alt="HEAD and BODY assembled illustration" width="480">
 
-*HEAD/BODYは実際の基板PNGを使用し、硬貨は寸法比較用の模式図です。すべて同じ縮尺（15 px/mm）で配置しています。*
+| HEAD | BODY |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/head_top_t.png" width="240" alt="HEAD"> | <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_t_s.png" width="240" alt="BODY"> |
+
+*実装イメージ。HEAD基板寸法：25.40 × 10.16 mm、BODY基板寸法：31 × 28 mm。*
 
 ## なぜ、HEADとBODYに分けたのか
 
