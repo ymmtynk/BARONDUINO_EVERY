@@ -23,7 +23,7 @@ flowchart TB
 
 ## 実寸比較 — 100円玉・500円玉と並べる
 
-![HEAD Rev.A11・BODY Rev.A4と100円玉（直径22.6mm）、500円玉（直径26.5mm）の同一縮尺比較](../assets/pcb-size-comparison.svg)
+![実装済み製品の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg)
 
 *HEAD/BODYは実際の基板PNGを使用し、硬貨は寸法比較用の模式図です。すべて同じ縮尺（15 px/mm）で配置しています。*
 
@@ -31,7 +31,7 @@ flowchart TB
 
 | 表面：デバッグ4端子 | 裏面：BODY接続用5接点 |
 | :---: | :---: |
-| <img src="../assets/head-reva11-top.png" alt="HEAD表面の実基板PNG" width="460"> | <img src="../assets/head-reva11-bottom.png" alt="HEAD裏面の実基板PNG" width="460"> |
+| <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/head_top_t.png" alt="HEAD 実装済み" width="460"> | <img src="../assets/head-reva11-bottom.png" alt="HEAD 裏面接点（設計資料）" width="460"> |
 
 *いずれもRev.A11の設計データから出力した未実装基板のPNGです。*
 
@@ -71,7 +71,7 @@ flowchart TB
 
 | 表面 | 裏面 |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO_EVERY_BODY/main/hardware/images/BARONDUINO_EVERY_BODY_RevA4_top.png" alt="BODY Rev.A4 表面" width="380"> | <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO_EVERY_BODY/main/hardware/images/BARONDUINO_EVERY_BODY_RevA4_bottom.png" alt="BODY Rev.A4 裏面" width="380"> |
+| <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_t_s.png" alt="BODY ペデスタル装着済み" width="380"> | <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_head_t_s.png" alt="HEAD 装着状態" width="380"> |
 
 *Rev.A4の未実装基板レンダリングです。*
 
@@ -88,9 +88,9 @@ BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ
 
 HEADは機器に埋め込んだ後も、**同じBODYを表面4端子に接続してファームウェアの修正・書き込みを繰り返せる設計**です。埋め込み前は裏面5接点とポゴピンで接続し、埋め込み後は表面4端子を利用します。最終ファームウェアを事前に確定させる必要はなく、コード修正→書き込み→動作確認を繰り返す開発を想定しています。
 
-実際にアクセスできるかどうかは、埋め込み先の筐体・実装方法で表面端子を利用可能にしておく必要があります。接続方法と書き込み手順の詳細は実機確認後に掲載します。
+実際にアクセスできるかどうかは、埋め込み先の筐体・実装方法で表面端子を利用可能にしておく必要があります。HEADを埋め込み先から給電している場合、ファームウェアの更新だけならGNDとUPDIの2本で接続できます（BODYの5V ENは開放）。シリアルモニタも使う場合はRX/TXを追加します。 詳細は[スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。
 
-HEADとBODYの端子接続・書き込み方法は、ファームウェアと実機の確認後に詳細を掲載します。
+[スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。
 
 ## PCB名刺
 
