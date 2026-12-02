@@ -3,7 +3,7 @@
 # is inherited from the referenced core platform arduino:megaavr.
 
 name=BARONDUINO Boards
-version=0.1.0
+version=0.1.1
 
 # Arduino megaAVR 1.8.8 uses avrdude 6.3.0-arduino17, which has no serialupdi.
 # Use avrdude 8.0.0-arduino1 (installed under packages/arduino/tools/avrdude).
