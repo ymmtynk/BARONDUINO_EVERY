@@ -33,16 +33,14 @@ HEADを埋め込み先から給電している場合、ファームウェアの�
 
 詳細は[スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。
 
-## Arduino IDE ボード定義（手動導入版 v0.1.0）
+## Arduino IDE ボード定義（v0.1.1）
 
-2026-11-30、試作BODYとHEAD A8でIDEからの書き込みとシリアルモニタへの自動復帰を確認しました。
+ボードマネージャから BARONDUINO Boards 0.1.1 を導入できます。追加のボードマネージャURLは `https://baronduino.uk/package_baronduino_index.json` です。ボード名は BARONDUINO Every です。
 
-1. Arduino IDEに Arduino megaAVR Boards 1.8.8 をインストールします。
-2. Arduinoのツール avrdude 8.0.0-arduino1 がインストールされていることを確認します。
-3. [boards.txt](hardware/baronduino/megaavr/boards.txt) と [platform.txt](hardware/baronduino/megaavr/platform.txt) をスケッチブックの `hardware/baronduino/megaavr/` に配置し、IDEを再起動します。
-4. BARONDUINO Boards → BARONDUINO EVERY を選択し、BODYのシリアルポートを選んで書き込みます。
+導入手順は[公式スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。旧手動導入版を使用していた場合は、スケッチブック内の旧 `hardware/baronduino/megaavr/` を取り除いてから導入してください。
 
-SerialUPDI 115200 bps、16 MHz、書き込み後の読み戻し照合を使用します。専用PID取得までは手動でボードを選択してください。ボードマネージャ配布は準備中です。
+2026-11-30、試作BODYとHEAD A8でIDEからの書き込みとシリアルモニタへの自動復帰を確認しました。SerialUPDI 115200 bps、16 MHz、書き込み後の読み戻し照合を使用します。
+
 
 **注意:** シリアルポートを1200 bpsで開いて閉じると、BODY自身がファーム更新用ブートローダーに入ります。HEADへの書き込みには1200 bpsタッチを使用しません。
 
