@@ -25,15 +25,11 @@ flowchart TB
 
 ![実装済み製品の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg)
 
-*HEAD/BODYは実際の基板PNGを使用し、硬貨は寸法比較用の模式図です。すべて同じ縮尺（15 px/mm）で配置しています。*
+*HEAD/BODYは実装済み製品のイメージ、硬貨は寸法比較用の模式図です。*
 
 ## HEAD — Rev.A11
 
-| 表面：デバッグ4端子 | 裏面：BODY接続用5接点 |
-| :---: | :---: |
-| <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/head_top_t.png" alt="HEAD 実装済み" width="460"> | <img src="../assets/head-reva11-bottom.png" alt="HEAD 裏面接点（設計資料）" width="460"> |
-
-*いずれもRev.A11の設計データから出力した未実装基板のPNGです。*
+<img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/head_top_t.png" alt="HEAD 実装済みイメージ" width="460">
 
 - **基板外形: 25.40 × 10.16 mm、厚さ0.8 mm（FR-4、2層）**
 - MCU: Microchip ATmega4809、VQFN-48、6 × 6 mm、0.4 mmピッチ
@@ -48,9 +44,7 @@ Rev.A11で赤色の電源LEDを追加しました。基板外形、側面24端�
 
 ### 5枚シート
 
-<img src="../assets/head-reva11-5sheet-top.png" alt="HEAD Rev.A11を5枚配置したシートの表面" width="280">
-
-切り離して使えるHEADを5枚並べたシートの表面レンダリングです。
+HEADを5枚並べた、切り離して使えるシートです。
 
 ### HEADの端子の役割
 
@@ -69,11 +63,11 @@ flowchart TB
 
 ## BODY — Rev.A4
 
-| 表面 | 裏面 |
+| BODY単体 | HEAD装着状態 |
 | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_t_s.png" alt="BODY ペデスタル装着済み" width="380"> | <img src="https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/body_ped_head_t_s.png" alt="HEAD 装着状態" width="380"> |
 
-*Rev.A4の未実装基板レンダリングです。*
+*ペデスタルを含む実装済み製品のイメージです。*
 
 BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ](https://github.com/ymmtynk/BARONDUINO_EVERY_BODY)に公開済みです。Rev.A4の回路構成および主要機能は電気的に等価な試作回路を用いて実機検証済みです。Rev.A4のPCBレイアウトでの実機評価は今後実施予定です。HEADの製造データは非公開です。
 
@@ -89,8 +83,6 @@ BODY Rev.A4の設計・製造データは[CERN-OHL-P-2.0で専用リポジトリ
 HEADは機器に埋め込んだ後も、**同じBODYを表面4端子に接続してファームウェアの修正・書き込みを繰り返せる設計**です。埋め込み前は裏面5接点とポゴピンで接続し、埋め込み後は表面4端子を利用します。最終ファームウェアを事前に確定させる必要はなく、コード修正→書き込み→動作確認を繰り返す開発を想定しています。
 
 実際にアクセスできるかどうかは、埋め込み先の筐体・実装方法で表面端子を利用可能にしておく必要があります。HEADを埋め込み先から給電している場合、ファームウェアの更新だけならGNDとUPDIの2本で接続できます（BODYの5V ENは開放）。シリアルモニタも使う場合はRX/TXを追加します。 詳細は[スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。
-
-[スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。
 
 ## PCB名刺
 
