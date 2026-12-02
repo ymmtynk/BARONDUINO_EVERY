@@ -3,7 +3,7 @@
     {
       "name": "baronduino",
       "maintainer": "BARONDUINO",
-      "websiteURL": "https://github.com/ymmtynk/BARONDUINO_EVERY",
+      "websiteURL": "https://baronduino.uk/",
       "email": "",
       "help": {
         "online": "https://github.com/ymmtynk/BARONDUINO_EVERY"
@@ -12,9 +12,34 @@
         {
           "name": "BARONDUINO Boards",
           "architecture": "megaavr",
+          "version": "0.1.1",
+          "category": "Contributed",
+          "url": "https://baronduino.uk/dist/baronduino-megaavr-0.1.1.zip",
+          "archiveFileName": "baronduino-megaavr-0.1.1.zip",
+          "checksum": "SHA-256:fb9c2135b947466d9ca9683e7c2950414eff70109da6cf1b22c5b7d65725673c",
+          "size": "1763",
+          "help": {
+            "online": "https://github.com/ymmtynk/BARONDUINO_EVERY"
+          },
+          "boards": [
+            {
+              "name": "BARONDUINO Every"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "avrdude",
+              "version": "8.0.0-arduino1"
+            }
+          ]
+        },
+        {
+          "name": "BARONDUINO Boards",
+          "architecture": "megaavr",
           "version": "0.1.0",
           "category": "Contributed",
-          "url": "https://raw.githubusercontent.com/ymmtynk/BARONDUINO_EVERY/main/software/boardmanager/baronduino-megaavr-0.1.0.zip",
+          "url": "https://baronduino.uk/dist/baronduino-megaavr-0.1.0.zip",
           "archiveFileName": "baronduino-megaavr-0.1.0.zip",
           "checksum": "SHA-256:45fbfdead8a69a974e19f222622c5160e3beb5b51153dbfaf9febfe1ec3fd717",
           "size": "1761",
