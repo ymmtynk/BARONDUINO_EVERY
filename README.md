@@ -1,4 +1,4 @@
-# BARONDUINO EVERY
+# BARONDUINO Every
 
 ### Born to be Embedded.
 **「組み込み」ではなく、「埋め込み」。**
@@ -19,7 +19,7 @@ BARONDUINOは、その疑問から生まれました。
 
 ## なぜ、HEADとBODYに分けたのか
 
-BARONDUINO EVERYでは、機器に残すマイコン本体を **HEAD**、開発時に使うUSBインターフェースを **BODY** として分離しました。
+BARONDUINO Everyでは、機器に残すマイコン本体を **HEAD**、開発時に使うUSBインターフェースを **BODY** として分離しました。
 
 - **HEAD** は、ATmega4809を搭載した **25.40 × 10.16 × 0.8 mm** の細長い基板。機器に必要なマイコンと接続端子を凝縮しました。
 - **BODY** は、USB-CとCH552Gを備えた開発用インターフェース。HEADとポゴピンで接続して使用する設計です。
@@ -45,7 +45,7 @@ flowchart TB
 
 ## 埋め込んだら終わり、ではない
 
-ここはBARONDUINO EVERYの重要な特徴です。
+ここはBARONDUINO Everyの重要な特徴です。
 
 **HEADは機器に埋め込んだ後も、BODYを表面4端子に接続してファームウェアを書き換えられる設計です。**
 
@@ -70,11 +70,11 @@ HEADには、用途の異なる3つの接続手段があります。
 
 **小さく埋め込めることと、埋め込んだ後も開発を続けられること。その両方を目指しています。**
 
-## BARONDUINOからBARONDUINO EVERYへ
+## BARONDUINOからBARONDUINO Everyへ
 
 BARONDUINOは、Arduino Nanoでも大きすぎる用途に向けて始まった超小型Arduino互換ボードの試みです。
 
-その考え方を受け継ぎ、ATmega4809を採用したのが **BARONDUINO EVERY**。Arduino Nano Everyのソフトウェア資産を活用できる互換性を目標に、HEADとBODYを分離した構成を追求しています。
+その考え方を受け継ぎ、ATmega4809を採用したのが **BARONDUINO Every**。Arduino Nano Everyのソフトウェア資産を活用できる互換性を目標に、HEADとBODYを分離した構成を追求しています。
 
 「小さなArduinoを作る」ことが目的ではありません。**使いたい機器の大きさや形を、マイコンボードに決めさせない**ことが目的です。
 
@@ -92,7 +92,7 @@ BARONDUINOは、Arduino Nanoでも大きすぎる用途に向けて始まった�
 
 ## PCB Business Card — 名刺も基板に
 
-BARONDUINO EVERYの考え方を、手に取れる形で紹介するための**PCB名刺**も設計しました。
+BARONDUINO Everyの考え方を、手に取れる形で紹介するための**PCB名刺**も設計しました。
 
 一枚の名刺基板に、切り離せるHEADとBODYを収め、QRコードとNFCタグを組み合わせています。名刺をきっかけにこのリポジトリを訪れた方が、製品の考え方から技術仕様、組立情報まで辿れる構成です。
 
