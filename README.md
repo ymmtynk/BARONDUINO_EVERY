@@ -1,5 +1,7 @@
 # BARONDUINO Every
 
+[English](README.en.md)
+
 ### Born to be Embedded.
 **「組み込み」ではなく、「埋め込み」。**
 
