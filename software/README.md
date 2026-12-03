@@ -1,6 +1,6 @@
 # Software / Programming
 
-BARONDUINO EVERYのソフトウェアは、**HEADのArduino Nano Every互換性**と、**BODYによる書き込み・シリアル通信機能**の2つに分けられます。
+BARONDUINO Everyのソフトウェアは、**HEADのArduino Nano Every互換性**と、**BODYによる書き込み・シリアル通信機能**の2つに分けられます。
 
 ## HEAD — Arduino Nano Every互換
 
@@ -29,13 +29,15 @@ HEADの埋め込み前後で、使用するBODYは同じです。接続する端
 
 これにより、HEADを機器へ埋め込んだ後も、BODYを介してファームウェアの修正・書き換えを継続できます。別種の専用書き込み装置を前提とするものではありません。なお、ブレークポイント設定やステップ実行などのオンチップデバッグには対応していません。
 
-HEADを埋め込み先から給電している場合、ファームウェアの更新だけならGNDとUPDIの2本で接続できます（5V端子は接続不要）。シリアルモニタも使う場合はRX/TXを追加します。
+HEADを埋込先から給電している場合、スケッチ書き込みだけならGNDとUPDIの2本で接続できます（5V端子は接続不要）。シリアルモニタも使う場合はRX/TXを追加します。
 
 詳細は[スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。
 
 ## Arduino IDE ボード定義（v0.1.1）
 
 ボードマネージャから BARONDUINO Boards 0.1.1 を導入できます。追加のボードマネージャURLは `https://baronduino.uk/package_baronduino_index.json` です。ボード名は BARONDUINO Every です。
+
+先に **Arduino megaAVR Boards** をインストールしてください。BARONDUINO Boards はそのコアとピン定義を参照します。
 
 導入手順は[公式スタートアップガイド](https://baronduino.uk/every/start/)を参照してください。旧手動導入版を使用していた場合は、スケッチブック内の旧 `hardware/baronduino/megaavr/` を取り除いてから導入してください。
 
