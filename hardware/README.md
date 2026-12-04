@@ -21,11 +21,11 @@ flowchart TB
 
 *機能を示す概念図です。寸法・端子位置を示す製造図ではありません。*
 
-## 実寸比較 — 100円玉・500円玉と並べる
+## 同一縮尺で比較 — Arduino Nano Every・100円玉・500円玉
 
-![実装済み製品の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg)
+![Arduino Nano Every・実装済みHEAD・BODY・100円玉・500円玉の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg)
 
-*HEAD/BODYは実装済み製品のイメージ、硬貨は寸法比較用の模式図です。*
+*HEAD/BODYは実装済み製品のイメージ、硬貨は寸法比較用の模式図です。Arduino Nano Everyは公称寸法に基づく概略形です。*
 
 ## HEAD — Rev.A11
 
