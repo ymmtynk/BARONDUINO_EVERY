@@ -23,7 +23,7 @@ flowchart TB
 
 ## 同一縮尺で比較 — Arduino Nano Every・100円玉・500円玉
 
-![Arduino Nano Every・実装済みHEAD・BODY・100円玉・500円玉の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg)
+![Arduino Nano Every・実装済みHEAD・BODY・100円玉・500円玉の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg?v=04)
 
 *HEAD/BODYは実装済み製品のイメージ、硬貨は寸法比較用の模式図です。Arduino Nano Everyは公称寸法に基づく概略形です。*
 

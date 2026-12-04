@@ -18,7 +18,7 @@
 
 ## 実装後のサイズ感
 
-![Arduino Nano Every、実装済みのHEAD Rev.A11、ペデスタル付きのBODY Rev.A4、100円玉と500円玉の同一縮尺比較](https://baronduino.uk/assets/product/size-comparison.svg)
+![Arduino Nano Every、実装済みのHEAD Rev.A11、ペデスタル付きのBODY Rev.A4、100円玉と500円玉の同一縮尺比較](https://baronduino.uk/assets/product/size-comparison.svg?v=04)
 
 *単体版の実装イメージです。Arduino Nano Everyは公称寸法に基づく概略形で同じ縮尺です。HEAD Rev.A11とペデスタル付きのBODY Rev.A4を、100円玉・500円玉と同じ縮尺で示しています。名刺に含まれるHEADとBODYも同じリビジョンです。*
 

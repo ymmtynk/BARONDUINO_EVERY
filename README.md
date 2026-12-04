@@ -15,7 +15,7 @@ BARONDUINOは、その疑問から生まれました。
 
 ## HEAD / BODY — サイズ比較
 
-![Arduino Nano Every・HEAD・BODY・100円玉・500円玉の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg)
+![Arduino Nano Every・HEAD・BODY・100円玉・500円玉の同一縮尺比較](https://raw.githubusercontent.com/ymmtynk/BARONDUINO.uk/main/assets/product/size-comparison.svg?v=04)
 
 *実装イメージと硬貨の模式図。Arduino Nano Everyは公称寸法に基づく概略形です。HEAD基板寸法：25.40 × 10.16 mm、BODY基板寸法：31 × 28 mm。*
 
