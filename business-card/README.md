@@ -16,11 +16,11 @@
 
 画像をクリックすると拡大できます。
 
-## 実際の基板とサイズ感
+## 実装後のサイズ感
 
-![単体版のHEAD Rev.A11・BODY Rev.A4と100円玉・500円玉との同一縮尺比較](../assets/pcb-size-comparison.svg)
+![実装済みのHEAD Rev.A11、ペデスタル付きのBODY Rev.A4、100円玉と500円玉の同一縮尺比較](https://baronduino.uk/assets/product/size-comparison.svg)
 
-*単体版のHEAD Rev.A11とBODY Rev.A4のサイズ比較です。名刺に含まれるHEADとBODYも同じリビジョンです。*
+*単体版の実装イメージです。HEAD Rev.A11とペデスタル付きのBODY Rev.A4を、100円玉・500円玉と同じ縮尺で示しています。名刺に含まれるHEADとBODYも同じリビジョンです。*
 
 **A business card that is also a circuit board.**
 
